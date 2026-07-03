@@ -22,8 +22,8 @@ Bot otomatis untuk daily vote pada **Listing Calls** di [Edel Finance Runway Des
 ### 1. Clone & Install
 
 ```bash
-git clone <your-repo-url>
-cd edel
+git clone https://github.com/0xKii/edel-auto-vote-bot.git
+cd edel-auto-vote-bot
 npm install
 ```
 
