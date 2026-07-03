@@ -1,0 +1,28 @@
+# Sensitive data (DO NOT COMMIT)
+cookie.txt
+sessions/
+states/
+credentials/
+*.log
+
+# State files
+state.json
+state-api.json
+listener-state.json
+
+# Archive (testing files)
+archive/
+
+# Node modules
+node_modules/
+package-lock.json
+
+# PM2
+.pm2/
+
+# OS
+.DS_Store
+*.swp
+*.swo
+*~
+venv/
